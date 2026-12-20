@@ -6,3 +6,5 @@ Height = float(input('Entry Height : '))
 Width = float(input('Entry Width : '))
 
 print("Triangle Area = ", TriangleArea(Height, Width))
+
+<a href="slide2.py">Go to Next Page</a>
