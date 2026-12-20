@@ -9,5 +9,5 @@ def CircleArea(radius):
 r = float(input("Enter radius: "))
 print("Circle Area =", CircleArea(r))
 
-<a href="index.py">Go to Previous Page</a>
+<a href="index.html">Go to Previous Page</a>
 <a href="slide3.py">Go to Next Page</a>
