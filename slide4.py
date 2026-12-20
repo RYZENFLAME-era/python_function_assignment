@@ -11,3 +11,6 @@ def TotalScore(Scores):
     return Total
 
 print('Total Score = ', TotalScore(ScoreList()))
+
+<a href="slide3.py">Go to Previous Page</a>
+<a href="slide5.py">Go to Next Page</a>
