@@ -50,3 +50,6 @@ print("Maximum Score =", Max(scores))
 print("Minimum Score =", Min(scores))
 print("Passed =", Passed(scores))
 print("Failed =", Failed(scores))
+
+<a href="slide4.py">Go to Previous Page</a>
+<a href="slide6.py">Go to Next Page</a>
