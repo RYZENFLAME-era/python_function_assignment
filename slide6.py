@@ -89,3 +89,5 @@ while True:
     print("Number of students Failed =", Failed(scores))
   else:
     print("Invalid choice! Please enter a number from 1 to 9.")
+
+<a href="slide5.py">Go to Previous Page</a>
