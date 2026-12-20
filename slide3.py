@@ -10,5 +10,5 @@ Total = TotalScore(Scores)
 Average = Total / len(Scores)
 print("Total = ", Total, " Average = ", Average)
 
-<a href="slide3.py">Go to Previous Page</a>
+<a href="slide2.py">Go to Previous Page</a>
 <a href="slide4.py">Go to Next Page</a>
